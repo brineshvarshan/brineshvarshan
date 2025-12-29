@@ -2,7 +2,7 @@
 
 # 🛡️ BRINESH VARSHAN 🛡️
 
-### `DevSecOps Engineer` | `Cloud Security Architect` | `Penetration Tester`
+### `DevSecOps Engineer` | `Cloud Security Architect` | `DevOps Engineer` | `Security Analyst` 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Breaking+Systems+to+Build+Them+Stronger;Automating+Security+%7C+Securing+Automation;From+Exploit+to+Deployment+%7C+Full+Stack+Security)](https://git.io/typing-svg)
 
@@ -86,7 +86,7 @@ From penetration testing at **Zoho Corporation** to automating secure deployment
 ## 🔥 BATTLE EXPERIENCE
 
 ### 🎯 **Zoho Corporation** | Penetration Testing Intern
-**May 2025 - June 2025**
+**May 2025 - July 2025**
 
 ```bash
 $ nmap -sV -A target.zoho.com
